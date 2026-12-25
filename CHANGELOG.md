@@ -9,6 +9,14 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.28.3] - 2026-12-24
+
+No change to any command.
+
+### Changed
+
+- **The README says this CLI runs Cascade Protocol v1,** that v2 support is planned, and where the v2 model is. The npm page shows it from this release.
+
 ## [0.28.2] - 2026-11-10
 
 An import now says whether the incoming records name the pod's owner, and a new verb reads whom a record file names before it is imported.
